@@ -1,0 +1,9 @@
+[project]
+name = "icml26-repro-nf7JT1jCSy-hybrid-randomized-smoothing"
+version = "0.1.0"
+description = "Clean-room reproduction of Hybrid Randomized Smoothing (Delattre et al.), ICML 2026, OpenReview nf7JT1jCSy."
+requires-python = ">=3.11,<3.13"
+dependencies = ["numpy", "scipy", "sympy"]
+
+[tool.pytest.ini_options]
+pythonpath = ["repro/src", "upstream"]

@@ -1,0 +1,24 @@
+{
+  "model_agnostic": {
+    "ok": true,
+    "params": [
+      "pA",
+      "tau",
+      "sigma",
+      "p_clean",
+      "p_adv",
+      "gamma",
+      "r_max"
+    ]
+  },
+  "nontrivial": {
+    "ok": true,
+    "n_pos": 12,
+    "n_tot": 12
+  },
+  "valid_tight": {
+    "ok": true,
+    "tau": 0.2,
+    "max_err": 1.1102230246251565e-16
+  }
+}

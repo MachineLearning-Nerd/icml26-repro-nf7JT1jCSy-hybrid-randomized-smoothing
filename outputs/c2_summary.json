@@ -1,0 +1,28 @@
+{
+  "gaussian_limit": {
+    "ok": true,
+    "max_diff_V": 1.4980239271267237e-12,
+    "max_diff_radius": 2.5632829192545614e-12
+  },
+  "discrete_limit": {
+    "ok": true,
+    "staircase": 0.6499999999999999,
+    "F_at_1e5": 0.6499999999999999
+  },
+  "np_optimality": {
+    "ok": true,
+    "closed": 0.33971435716812753,
+    "mc": 0.3396745,
+    "rel_err": 0.00011732553330920384
+  },
+  "strict_generalization": {
+    "ok": true,
+    "r_gaussian": 0.8416212335729143,
+    "r_hybrid": 0.7587708814553957
+  },
+  "neg_control": {
+    "ok": true,
+    "closed": 0.33971435716812753,
+    "separable": 0.4500598055175086
+  }
+}
