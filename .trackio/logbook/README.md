@@ -1,5 +1,5 @@
 ---
-title: "Repro - Hybrid Randomized Smoothing (nf7JT1jCSy)"
+title: "Hybrid Randomized Smoothing (`nf7JT1jCSy`)"
 emoji: 🛡️
 colorFrom: yellow
 colorTo: red
@@ -13,6 +13,6 @@ tags:
  - paper-nf7JT1jCSy
 ---
 
-# Repro - Hybrid Randomized Smoothing (nf7JT1jCSy)
+# Hybrid Randomized Smoothing (`nf7JT1jCSy`)
 
 An open experiment logbook, published with [Trackio](https://github.com/gradio-app/trackio).
