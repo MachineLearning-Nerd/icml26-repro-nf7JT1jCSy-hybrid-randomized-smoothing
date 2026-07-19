@@ -47,3 +47,7 @@ Final invariant: `approaches_executed == 10`, route numbers are exactly
 `[1,2,3,4,5,6,7,8,9,10]`, every route is verified, and an attempted route 11
 is rejected. Raw evidence is under `outputs/claim1_exactly10/`; the independent
 verifier does not import the production certificate module.
+
+Official acceptance: Claim 1 is `verified`, quality `high`, at exact public
+Space SHA `8a9b8651925507234e25f310cd5f35cab4e81b60` on
+`2026-07-19T03:50:03+00:00`.

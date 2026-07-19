@@ -5,6 +5,9 @@ Perturbations via Hybrid Randomized Smoothing* (Delattre et al.; arXiv
 [2605.12876](https://arxiv.org/abs/2605.12876)) for the ICML 2026 Agent
 Reproduction Challenge.
 
+**Official result:** high-quality **4/4**, both claims `verified`, at immutable
+Space SHA `8a9b8651925507234e25f310cd5f35cab4e81b60` (judged 2026-07-19).
+
 ## Results
 
 | Claim | Verdict | Decisive evidence |

@@ -1,8 +1,9 @@
 # STATUS — Hybrid Randomized Smoothing (`nf7JT1jCSy`)
 
-**State:** official 3/4 at the old Space SHA; Claim-1 actual-model repair
-completed locally with exactly 10/10 approaches and awaiting exact-SHA
-publication/re-judging.
+**State:** **official high-quality 4/4** at exact Space SHA
+`8a9b8651925507234e25f310cd5f35cab4e81b60`, judged
+`2026-07-19T03:50:03+00:00`. Claim 1 moved from `toy` to `verified`; Claim 2
+remains `verified`.
 
 ## Judge-identified gap
 
@@ -25,3 +26,11 @@ All raw and summary artifacts are under `outputs/claim1_exactly10/`. Ten tests
 pass. The independent verifier recomputes statistical bounds, hybrid radii,
 route aggregates, official parity, and evidence hashes without importing the
 production module. Route 11 is fail-closed and rejected.
+
+## Official acceptance
+
+The judge explicitly accepted the 373,760 black-box CLIP predictions, pinned
+151.3M-parameter model, real Flickr30k/CIFAR-10 data, 97/100 and 74/100 positive
+certificates, retained adverse outcomes, and invalid-unimodal-composition
+control. The authoritative exact-SHA verdict is saved in
+`outputs/claim1_exactly10/official_verdict.json`.
