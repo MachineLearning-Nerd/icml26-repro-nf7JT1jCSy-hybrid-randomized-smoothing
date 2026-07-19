@@ -2,10 +2,18 @@
   "space_id": "DineshAI/nf7JT1jCSy",
   "emoji": "🛡️",
   "created_at": "2026-07-17T17:00:00+00:00",
-  "paper": {"arxiv_id": "2605.12876", "openreview_id": "nf7JT1jCSy", "title": "Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing"},
-  "tags": ["icml2026-repro", "paper-nf7JT1jCSy"],
+  "paper": {
+    "arxiv_id": "2605.12876",
+    "openreview_id": "nf7JT1jCSy",
+    "title": "Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-nf7JT1jCSy"
+  ],
   "autosync": true,
   "private": false,
   "title": "Repro - Hybrid Randomized Smoothing (nf7JT1jCSy)",
-  "artifacts_bucket": "DineshAI/nf7JT1jCSy-artifacts"
+  "artifacts_bucket": "DineshAI/nf7JT1jCSy-artifacts",
+  "local_dashboards": {}
 }

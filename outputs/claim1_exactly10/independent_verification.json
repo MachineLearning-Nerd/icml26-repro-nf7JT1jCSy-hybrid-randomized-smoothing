@@ -1,0 +1,32 @@
+{
+  "independent_of_production_module": true,
+  "approaches_verified": 10,
+  "route_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "route11_rejected": true,
+  "all_checks_passed": true,
+  "maximum_recomputed_radius_error": 0.0,
+  "official_kernel_max_error": 0.0,
+  "official_radius_max_error": 4.249434137904018e-12,
+  "evidence_rows_verified": 430,
+  "artifact_sha256": {
+    "summary.json": "d5d867c8647ac73191e089a912d35bad513402ccf2038811cf3fea02de6663bb",
+    "route_checkpoint.json": "ca094dced5d7a382fa672b41ee0bb5dab052269c45e6c19471a320d874d64076",
+    "primary_flickr_certificates.csv": "91530e3c0bd3ed67c8a97f79a5b1ff3c68e7c2536aa20d7e8c1a2b9f10ae22c0",
+    "cifar10_certificates.csv": "76c8609d0d7676aaaa01fc9428a028a846b7c883db0a932d79ef6d8c7aee1ca8",
+    "parameter_and_budget_sweeps.csv": "055830014da9726e42695bd6c838006999462cafd229c8989904bcab6ed73d29",
+    "joint_attack_results.csv": "dd3b6001f1ae22d3b425e74e18039b00b9133716923e543c4c2371cb57c238d6",
+    "flickr_baseline_scores.npz": "4f2cec6077521554eb1f9c04138e745d00a15deaaa7e3dc69aca7f6509c5ea7c",
+    "flickr_captions.json": "7b2353cf2ad7be048bf41dc107414e701c79ec65b02e6dbc26ced3dcef0db9ba"
+  }
+}

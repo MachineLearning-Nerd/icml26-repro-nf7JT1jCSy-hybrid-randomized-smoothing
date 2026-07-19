@@ -3,7 +3,19 @@ name = "icml26-repro-nf7JT1jCSy-hybrid-randomized-smoothing"
 version = "0.1.0"
 description = "Clean-room reproduction of Hybrid Randomized Smoothing (Delattre et al.), ICML 2026, OpenReview nf7JT1jCSy."
 requires-python = ">=3.11,<3.13"
-dependencies = ["numpy", "scipy", "sympy"]
+dependencies = [
+  "datasets==3.6.0",
+  "numpy",
+  "pillow",
+  "pyarrow",
+  "scikit-learn==1.7.1",
+  "scipy",
+  "statsmodels",
+  "sympy",
+  "torch==2.7.1",
+  "torchvision==0.22.1",
+  "transformers==4.53.2",
+]
 
 [tool.pytest.ini_options]
 pythonpath = ["repro/src", "upstream"]

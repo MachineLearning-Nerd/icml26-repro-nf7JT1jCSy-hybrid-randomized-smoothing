@@ -1,0 +1,190 @@
+{
+  "paper": "Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing",
+  "openreview_id": "nf7JT1jCSy",
+  "claim": 1,
+  "paper_pdf_sha256": "a44a1d0dfa3b8684b3b004854933c94c37b0bb7dcdef8747156979e545d9138e",
+  "official_code_commit": "3707eec87a65501692f57682e4853583685669f9",
+  "model": {
+    "id": "openai/clip-vit-base-patch32",
+    "commit": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "parameters": 151277313
+  },
+  "primary_data": {
+    "id": "nlphuji/flickr30k",
+    "commit": "2b239befc81b6e3f035ce6bd52f5f4d60f5625f7",
+    "shard_rows": 3800,
+    "shard_sha256": "d3739eb8f763b43ea4150161b7282580fb5b2c4bcd08b7331a5f63111cc51879"
+  },
+  "cross_dataset": {
+    "id": "uoft-cs/cifar10",
+    "test_rows": 10000,
+    "parquet_sha256": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Linux-7.0.9-arch2-1-x86_64-with-glibc2.43",
+    "numpy": "2.5.1",
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce GTX 1050"
+  },
+  "approaches_executed": 10,
+  "route_numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "route11_rejected": true,
+  "all_routes_verified": true,
+  "claim1_verified": true,
+  "routes": [
+    {
+      "route": 1,
+      "name": "full_shard_flickr30k_clip_classifier_audit",
+      "pairs": 3800,
+      "calibration_pairs_per_class": 2800,
+      "heldout_pairs_per_class": 1000,
+      "threshold": 0.25448372960090637,
+      "calibration_auc": 0.9965951530612245,
+      "heldout_auc": 0.997462,
+      "heldout_balanced_accuracy": 0.9724999999999999,
+      "positive_score_mean": 0.3265853822231293,
+      "mismatch_score_mean": 0.1635618656873703,
+      "runtime_seconds": 98.46997339697555,
+      "verified": true
+    },
+    {
+      "route": 2,
+      "name": "primary_flickr30k_hybrid_certificate",
+      "examples": 100,
+      "monte_carlo_trials": 204800,
+      "certified_examples": 97,
+      "certified_fraction": 0.97,
+      "mean_certified_radius": 0.2036084893152001,
+      "minimum_p_lcb": 0.3568667391601481,
+      "mean_p_lcb": 0.9837445079047075,
+      "verified": true,
+      "runtime_seconds": 2626.0929091910366
+    },
+    {
+      "route": 3,
+      "name": "cifar10_clip_cross_dataset_certificate",
+      "examples": 100,
+      "monte_carlo_trials": 102400,
+      "certified_examples": 74,
+      "certified_fraction": 0.74,
+      "mean_certified_radius": 0.1309203896557526,
+      "minimum_p_lcb": 0.0022796877657609606,
+      "mean_p_lcb": 0.7643900664606328,
+      "verified": true,
+      "test_images": 10000,
+      "baseline_calibration_auc": 0.9703201800000001,
+      "baseline_heldout_auc": 0.9676991,
+      "baseline_heldout_balanced_accuracy": 0.9106,
+      "runtime_seconds": 1352.4117748700082
+    },
+    {
+      "route": 4,
+      "name": "actual_model_text_corruption_rate_sweep",
+      "examples": 60,
+      "monte_carlo_trials": 15360,
+      "certified_examples": 58,
+      "certified_fraction": 0.9666666666666667,
+      "mean_certified_radius": 0.15217536767697395,
+      "minimum_p_lcb": 0.5352118798501699,
+      "mean_p_lcb": 0.9652660665356391,
+      "verified": true,
+      "settings": [
+        0.1,
+        0.25,
+        0.5
+      ]
+    },
+    {
+      "route": 5,
+      "name": "actual_model_image_noise_scale_sweep",
+      "examples": 60,
+      "monte_carlo_trials": 15360,
+      "certified_examples": 58,
+      "certified_fraction": 0.9666666666666667,
+      "mean_certified_radius": 0.18558245602081877,
+      "minimum_p_lcb": 0.00916840930502888,
+      "mean_p_lcb": 0.9541562125747702,
+      "verified": true,
+      "settings": [
+        0.025,
+        0.05,
+        0.1
+      ]
+    },
+    {
+      "route": 6,
+      "name": "actual_model_discrete_budget_sweep",
+      "examples": 80,
+      "monte_carlo_trials": 20480,
+      "certified_examples": 18,
+      "certified_fraction": 0.225,
+      "mean_certified_radius": 0.028517940209588765,
+      "minimum_p_lcb": 0.3498252270250219,
+      "mean_p_lcb": 0.9273416837950229,
+      "verified": true,
+      "budgets": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "route": 7,
+      "name": "uniform_vs_absorbing_actual_model_kernel_audit",
+      "examples_per_kernel": 20,
+      "uniform_certified": 19,
+      "absorbing_certified": 19,
+      "uniform_mean_radius": 0.15816950989130302,
+      "absorbing_mean_radius": 0.16872611091572606,
+      "verified": true
+    },
+    {
+      "route": 8,
+      "name": "official_vs_clean_room_actual_probability_parity",
+      "actual_probability_inputs": 100,
+      "kernel_max_error": 0.0,
+      "radius_max_error": 4.249434137904018e-12,
+      "radius_mean_error": 4.0717779148380376e-12,
+      "verified": true
+    },
+    {
+      "route": 9,
+      "name": "empirical_joint_image_suffix_attack_soundness",
+      "attacks": 10,
+      "positive_attacks": 5,
+      "mismatch_attacks": 5,
+      "nonviolations": 10,
+      "minimum_attacked_p_hat": 1.0,
+      "all_attack_radii_within_certificate": true,
+      "verified": true
+    },
+    {
+      "route": 10,
+      "name": "unimodal_composition_failure_control",
+      "actual_model_probabilities": 100,
+      "joint_smaller_than_image_only_cases": 100,
+      "mean_joint_radius": 0.2036084893152001,
+      "mean_image_only_radius": 0.2523152250754478,
+      "mean_invalid_overstatement": 0.048706735760247755,
+      "maximum_invalid_overstatement": 0.14296690380343355,
+      "verified": true
+    }
+  ]
+}

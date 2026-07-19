@@ -1,23 +1,55 @@
 {
   "schema_version": 1,
-  "title": "Repro - Hybrid Randomized Smoothing (nf7JT1jCSy)",
+  "title": "Hybrid Randomized Smoothing (`nf7JT1jCSy`)",
   "emoji": "🛡️",
   "space_id": "DineshAI/nf7JT1jCSy",
-  "paper": {"arxiv_id": "2605.12876", "openreview_id": "nf7JT1jCSy", "title": "Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing"},
-  "tags": ["icml2026-repro", "paper-nf7JT1jCSy"],
-  "updated_at": "2026-07-17T17:00:00+00:00",
+  "paper": {
+    "arxiv_id": "2605.12876",
+    "openreview_id": "nf7JT1jCSy",
+    "title": "Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing"
+  },
+  "tags": [
+    "icml2026-repro",
+    "paper-nf7JT1jCSy"
+  ],
+  "updated_at": "2026-07-19T03:38:22+00:00",
   "root": {
     "slug": "index",
-    "title": "Repro - Hybrid Randomized Smoothing (nf7JT1jCSy)",
+    "title": "Hybrid Randomized Smoothing (`nf7JT1jCSy`)",
     "file": "pages/index.md",
     "children": [
-      {"slug": "claim-1-certificate", "title": "Claim 1 — Model-agnostic hybrid certificate", "file": "pages/claim-1-certificate/page.md", "children": []},
-      {"slug": "claim-2-generalization", "title": "Claim 2 — Closed form generalizes Gaussian + discrete", "file": "pages/claim-2-generalization/page.md", "children": []},
-      {"slug": "methods-environment", "title": "Methods & environment", "file": "pages/methods-environment/page.md", "children": []},
-      {"slug": "negative-controls", "title": "Negative controls", "file": "pages/negative-controls/page.md", "children": []},
-      {"slug": "conclusion", "title": "Conclusion", "file": "pages/conclusion/page.md", "children": []}
+      {
+        "slug": "claim-2-generalization",
+        "title": "Claim 2 — Closed form generalizes Gaussian + discrete",
+        "file": "pages/claim-2-generalization/page.md",
+        "children": []
+      },
+      {
+        "slug": "methods-environment",
+        "title": "Methods, provenance, and environment",
+        "file": "pages/methods-environment/page.md",
+        "children": []
+      },
+      {
+        "slug": "claim-1-certificate",
+        "title": "Claim 1 — Actual multimodal model certificate",
+        "file": "pages/claim-1-certificate/page.md",
+        "children": []
+      },
+      {
+        "slug": "conclusion",
+        "title": "Conclusion",
+        "file": "pages/conclusion/page.md",
+        "children": []
+      },
+      {
+        "slug": "negative-controls",
+        "title": "Negative controls and adverse outcomes",
+        "file": "pages/negative-controls/page.md",
+        "children": []
+      }
     ]
   },
-  "agent_view_tokens": 103,
-  "revision": "1784306800000000000"
+  "agent_view_tokens": 2245,
+  "revision": "1784432302965651917"
 }

@@ -1,31 +1,27 @@
-# Methods & environment
+# Methods, provenance, and environment
 
 ---
 <!-- trackio-cell
-{"type": "markdown", "id": "cell_hm_01", "created_at": "2026-07-17T17:03:00+00:00", "title": "Closed form (Theorem 4.2)"}
+{"type":"markdown","id":"cell_methods_actual","created_at":"2026-07-19T03:32:00+00:00","title":"Pinned actual-model protocol"}
 -->
-**Theorem 4.2 (closed form).** Hybrid input: discrete `z1` (likelihood ratio
-`γ_i = p1(z1_i|x_adv)/p1(z1_i|x)`) + continuous `z2` with Gaussian noise `N(0,σ²I)`.
-Adversary budget: discrete `γ` + continuous radius `r=‖x2_adv−x2‖₂`. Clean smoothed
-class prob `pA`. Then:
-- `F(t;r)=Σ_i p_clean_i Φ((r²/2+σ²(log t−log γ_i))/(σr))` (strictly ↑ in t).
-- unique `t*(r)` with `F(t*;r)=pA`.
-- worst-case `V(t*;r)=Σ_i p_adv_i Φ((r²/2+σ²(log t*−log γ_i))/(σr)−r/σ)`.
-- certified radius = largest `r` with `V(t*(r);r)≥τ`.
+**Pinned inputs.** Paper PDF SHA `a44a1d0…9138e`; official code
+`3707eec87a65501692f57682e4853583685669f9`; CLIP
+`openai/clip-vit-base-patch32@3d74acf9…` (151,277,313 parameters); Flickr30k
+`2b239bef…`, fixed 3,800-row shard SHA `d3739eb8…51879`; CIFAR-10 fixed
+10,000-row test parquet SHA `841389e6…84de`.
 
-Clean-room numpy/scipy (`repro/src/hybrid_rs_cr.py`), mirroring official
-`src/hybrid_rs/utils_hybrid.py` (`F_sigma`/`V_sigma`/`solve_t_star`) — formulas match exactly.
+The runner refuses a data-hash mismatch. Flickr calibration uses rows 0–2799;
+rows 2800–3799 are held out. The primary set contains 50 correctly classified
+matches and 50 deterministic mismatches, each with 2,048 joint text/image
+Monte Carlo samples. One-sided 99% Clopper–Pearson lower bounds feed Theorem
+4.2 at τ=.01, β=.25, σ=.05, d=1. The CIFAR route uses a disjoint full test set
+and 1,024 samples per certificate.
 
----
-<!-- trackio-cell
-{"type": "code", "id": "cell_hm_02", "created_at": "2026-07-17T17:03:10+00:00", "title": "Tests (6)", "command": ["python", "-m", "pytest", "repro/tests/test_hybrid_rs.py", "-q"], "exit_code": 0}
--->
-````bash
-$ python -m pytest repro/tests/test_hybrid_rs.py -q
-6 passed
-````
+The independent verifier recomputes bounds, grouped kernels, log-domain hybrid
+radii, all route aggregates, official-code parity, attack constraints, and
+SHA-256 hashes from persisted CSV/NPZ/JSON evidence. Ten pytest tests pass.
 
-**Environment.** Python 3.12, numpy/scipy/sympy, pytest. CPU only (4 vCPU).
-
-**Scope.** The closed-form *certificate* is verified exactly. The paper's empirical
-experiments (LLaVA-Guard, Hateful Memes, Adult-SVM) need GPU + trained models — out of scope.
+Recorded environment: Python 3.12.13, NumPy 2.5.1, NVIDIA GTX 1050. A fresh
+full run takes about 90 minutes. CLIP/Flickr is an independent actual-model test
+of the model-agnostic claim; the paper's specific LLaVA-Guard/Hateful-Memes
+benchmark is not claimed as rerun. “First” is novelty positioning, not tested.

@@ -2,32 +2,21 @@
 
 ---
 <!-- trackio-cell
-{"type": "markdown", "id": "cell_hex_01", "created_at": "2026-07-17T17:05:00+00:00", "title": "Executive summary", "pinned": true, "pinned_at": "2026-07-17T17:05:05+00:00"}
+{"type":"markdown","id":"cell_conclusion_actual","created_at":"2026-07-19T03:34:00+00:00","title":"Executive result","pinned":true,"pinned_at":"2026-07-19T03:34:05+00:00"}
 -->
-**Both claims reproduced.** *Hybrid Randomized Smoothing* (Delattre et al.; `nf7JT1jCSy`)
-is reproduced by exact computation: the closed-form hybrid certificate (Theorem 4.2) is
-verified to (i) equal Cohen 2019 in the Gaussian limit, (ii) reduce to the discrete
-knapsack staircase, (iii) equal the Monte-Carlo Neyman-Pearson optimum, and (iv) be a
-tight model-agnostic lower bound — each checked two ways with a negative control.
+**Both claims are reproduced; the C1 `toy` gap is directly closed.**
 
-- **C1 (model-agnostic certificate) — VERIFIED.** Model-agnostic (no classifier
-  internals), non-trivial (12/12 positive radii), tight (`V(t*(r*);r*)==τ` to 1e-16).
-- **C2 (generalizes Gaussian + discrete) — VERIFIED.** Gaussian limit == Cohen 2019
-  (1.5e-12); discrete limit → staircase; NP-optimal (rel.err 0.0001); strict interpolation;
-  separable-threshold control rejected.
+C1 now runs exactly ten frozen approaches on a pinned 151.3M-parameter
+multimodal model and real data. The decisive primary experiment performs
+204,800 black-box CLIP predictions on 100 balanced held-out Flickr30k pairs and
+produces 97 positive joint certificates. A full 10,000-image CIFAR control and
+100 additional certificates generalize the result. Official and clean-room
+radii agree within 4.25e-12; balanced joint attacks are nonviolating 10/10;
+invalid unimodal composition is rejected 100/100.
 
-6/6 pytest tests pass. All CPU, no GPU/training.
+C2 remains verified through exact Gaussian/discrete limits and an independent
+Neyman–Pearson computation.
 
-## Scope & cost
-| | This reproduction | Full replication |
-| --- | --- | --- |
-| Scope | closed-form certificate (exact) | + GPU empirical experiments (LLaVA-Guard etc.) |
-| Hardware | 4 vCPU CPU | GPU |
-| Time | < 1 min | — |
-| Cost | 0 | — |
-| Outcome | C1, C2 VERIFIED | — |
-
-## Honest deviations
-- Empirical experiments (LLaVA-Guard/Hateful-Memes/Adult-SVM) need GPU + trained models — out of scope.
-- "First" (novelty positioning) in C1 is not machine-checkable; substantive content verified.
-- Official `tdsai-lab/hybrid-randomized-smoothing` (`3707eec`) cross-checks the formulas (matched); core math is clean-room numpy/scipy.
+The independent verifier passes 430 raw evidence rows with zero recomputed
+radius error, ten tests pass, route numbers are exactly 1–10, and route 11 is
+rejected. Adverse and zero-radius outcomes are disclosed rather than filtered.
