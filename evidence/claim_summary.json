@@ -1,0 +1,25 @@
+{
+  "paper": "nf7JT1jCSy",
+  "paper_source": "OpenReview:nf7JT1jCSy",
+  "repository": "icml26-hybrid-randomized-smoothing",
+  "claims": {
+    "C1": {
+      "status": "VERIFIED_ACTUAL_MODEL_DATA_SCOPED",
+      "promoted": true,
+      "scope_note": "CLIP/Flickr30k/CIFAR-10 actual-model repair; LLaVA-Guard/Hateful-Memes benchmark not claimed"
+    },
+    "C2": {
+      "status": "VERIFIED_NUMERICAL_CLEAN_ROOM",
+      "promoted": true,
+      "scope_note": "Gaussian/discrete limits, NP numerical check, strict intermediate channel, and negative control"
+    }
+  },
+  "official_challenge_result": {
+    "score": 4,
+    "maximum_score": 4,
+    "quality": "high",
+    "space_sha": "8a9b8651925507234e25f310cd5f35cab4e81b60",
+    "promoted_as_new_score": false
+  },
+  "official_author_endorsement": false
+}

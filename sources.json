@@ -1,0 +1,57 @@
+{
+  "paper": {
+    "title": "Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing",
+    "authors": [
+      "Blaise Delattre",
+      "Hengyu Wu",
+      "Paul Caillon",
+      "Wei Yang Bryan Lim",
+      "Yang Cao"
+    ],
+    "arxiv": "https://arxiv.org/abs/2605.12876",
+    "openreview": "https://openreview.net/forum?id=nf7JT1jCSy",
+    "icml_downloads": "https://icml.cc/Downloads/2026",
+    "identifier": "OpenReview:nf7JT1jCSy",
+    "access_note": "The OpenReview page required browser verification during the audit; arXiv and the official ICML listing confirmed the title, authors, and venue."
+  },
+  "official_source": {
+    "url": "https://github.com/tdsai-lab/hybrid-randomized-smoothing",
+    "commit": "3707eec87a65501692f57682e4853583685669f9",
+    "local_path": "upstream/",
+    "is_submodule": false
+  },
+  "model": {
+    "id": "openai/clip-vit-base-patch32",
+    "commit": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+    "parameters": 151277313
+  },
+  "datasets": {
+    "flickr30k": {
+      "id": "nlphuji/flickr30k",
+      "commit": "2b239befc81b6e3f035ce6bd52f5f4d60f5625f7",
+      "rows": 3800,
+      "sha256": "d3739eb8f763b43ea4150161b7282580fb5b2c4bcd08b7331a5f63111cc51879"
+    },
+    "cifar10": {
+      "id": "uoft-cs/cifar10",
+      "rows": 10000,
+      "sha256": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de"
+    }
+  },
+  "campaign": {
+    "space": "https://huggingface.co/spaces/DineshAI/nf7JT1jCSy",
+    "space_sha": "8a9b8651925507234e25f310cd5f35cab4e81b60",
+    "judged_at": "2026-07-19T03:50:03+00:00",
+    "score": 4,
+    "maximum_score": 4,
+    "quality": "high",
+    "official_verdict": "outputs/claim1_exactly10/official_verdict.json",
+    "claim1_producer": "repro/src/run_claim1_exactly10.py",
+    "claim1_verifier": "repro/src/verify_claim1_evidence.py"
+  },
+  "public_logbook": {
+    "url": "https://huggingface.co/spaces/DineshAI/nf7JT1jCSy",
+    "status": "historical challenge evidence; no new score or author endorsement claimed"
+  },
+  "retrieved_at": "2026-08-15"
+}

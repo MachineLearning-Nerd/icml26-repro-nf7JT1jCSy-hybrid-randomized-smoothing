@@ -1,7 +1,7 @@
 [project]
-name = "icml26-repro-nf7JT1jCSy-hybrid-randomized-smoothing"
+name = "icml26-hybrid-randomized-smoothing"
 version = "0.1.0"
-description = "Clean-room reproduction of Hybrid Randomized Smoothing (Delattre et al.), ICML 2026, OpenReview nf7JT1jCSy."
+description = "Independent reproduction audit of Certified Robustness under Heterogeneous Perturbations via Hybrid Randomized Smoothing, ICML 2026, OpenReview nf7JT1jCSy."
 requires-python = ">=3.11,<3.13"
 dependencies = [
   "datasets==3.6.0",
